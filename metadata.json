@@ -1,0 +1,6 @@
+{
+  "name": "Gesellschaft",
+  "description": "An edgy, minimalist AI chat platform with image recognition, customizable third-party OpenAI-compatible API endpoints, and a hidden admin mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
